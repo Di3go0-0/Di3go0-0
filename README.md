@@ -1,166 +1,57 @@
-<img align="right"
-src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visitorsBadge"/>
-<br>
-
-<div id="header" align="center">
-  <img alt="Coding" align="center" width="600vh" height="300vh" src="https://github.com/Di3go0-0/Di3go0-0/blob/main/gif/6171819be4c31993357d758196c75701.gif">
-</div>
-
-----
-
-<h1 align="center"><b>Hi, I'm Diego</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm Diego Rincón 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Backend+Developer,;Systems+and+Computing+Engineer,;Active+Learner/Researcher,;Love+to+learn+new+things..<3;:)+Arch+Linux%2C+Hyprland+%26+Nvim+Enthusiast!+%3C3">
+  <b>Backend Developer</b> · Systems and Computing Engineer<br>
+  NestJS · TypeScript · Hexagonal Architecture · DDD · AWS Cloud Native
 </p>
 
-## <picture><img src="https://github.com/Di3go0-0/Di3go0-0/blob/main/gif/about_me.gif" width="50px"></picture> **About Me**
-
-  <div align="center" style="display: flex;">
-  <h1>👋 Hi, I'm Diego Rincón</h1>
-  <p>
-    <b>Systems and Computing Engineer | Backend Developer</b>
-  </p>
-  <p>
-    I build scalable, high-performance server-side applications with <b>Node.js, NestJS, and TypeScript</b>. 
-    My focus is on <b>Clean Architecture, Microservices</b>, and ensuring data consistency through advanced patterns like <b>SAGA</b>.
-  </p>
-  <p>
-    🚀 Currently diving deep into Distributed Systems and Cloud Infrastructure. 
-    <br>
-    🏋️ Outside of code, you'll find me hitting personal bests at the gym or exploring new music.
-  </p>
-  <p>
-    <i>"Turning complex business logic into elegant, maintainable code."</i>
-  </p>
-</div>
-
-<h1 align="center"> 🌐 Socials: </h1>
-
-<div align="center">
-    <a href="https://www.linkedin.com/in/diego-rincón-0aab7227b/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
-    </a>
-    <a href="https://discord.gg/.diego_03962" target="_blank">
-        <img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" />
-    </a>
-    <a href="https://stackoverflow.com/users/24175645/juan-diego-rincón" target="_blank">
-        <img src="https://skillicons.dev/icons?i=stackoverflow&theme=dark" alt="Stack Overflow" />
-    </a>
-    <a href="https://www.instagram.com/di3ghoul/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" />
-    </a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/di3go00"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:juandiegorinconfranco@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Pereira,%20Colombia-Remote-2ea44f?style=for-the-badge" alt="Location"/>
+</p>
 
 ---
 
-<h1 align="center"> 💻 Tech Stack </h1>
+### About me
 
-<div align="center">
-  <h3>🚀 Professional Development</h3>
-  <br>
-  <table align="center">
-    <tr>
-      <td align="center" width="400" valign="top">
-        <p><strong>Languages</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=js,ts,cs&theme=dark" /></kbd>
-      </td>
-      <td align="center" width="400" valign="top">
-        <p><strong>Frameworks & Libraries</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=nest,express,react,dotnet&theme=dark" /></kbd>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="400" valign="top">
-        <p><strong>Databases</strong></p>
-        <div align="center">
-          <kbd>
-            <img src="https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white" height="35" style="vertical-align: middle; margin-right: 5px; border-radius: 4px;" />
-            <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" style="vertical-align: middle;" />
-          </kbd>
-        </div>
-      </td>
-      <td align="center" width="400" valign="top">
-        <p><strong>Tools & Workflow</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,bash,docker&theme=dark" /></kbd>
-      </td>
-    </tr>
-  </table>
-</div>
+I build backend services with **NestJS, TypeScript and Node.js** using **Hexagonal Architecture (ports and adapters)** and **DDD**, for financial, e-commerce and institutional platforms.
 
-<br>
+- ⚙️ **Event-driven systems** on AWS (Lambda, SQS, SNS, EventBridge) and Azure Service Bus, with **SAGA** and **Outbox** patterns for distributed consistency.
+- 🔌 Service-to-service communication with **gRPC** and REST.
+- 🗄️ Relational and NoSQL data modeling: PostgreSQL, MySQL, SQL Server, Oracle, DynamoDB (single-table design), Redis, OpenSearch.
+- 🚀 Infrastructure as code with **Terraform**, **Docker**, and CI/CD with GitHub Actions and Azure DevOps.
+- 🧪 Strict typing, SOLID, tests with Jest and reusable modules that make the whole team faster.
 
-<div align="center">
-  <h3>🎯 Hobbies & Interests</h3>
-  <p><em>Passionate about low-level programming and environment rice</em></p>
-  <br>
-  <table align="center">
-    <tr>
-      <td align="center" width="400" valign="top">
-        <p><strong>Languages</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=cpp,rust,go&theme=dark" /></kbd>
-      </td>
-      <td align="center" width="400" valign="top">
-        <p><strong>Frameworks & Skills</strong></p>
-        <kbd>
-        <p align="left">
-          <a href="https://gin-gonic.com/"><img src="https://raw.githubusercontent.com/gin-gonic/logo/master/color.png" height="40" /></a>
-        </p>
-        </kbd>
-      </td>
-    </tr>
-    <tr>
-     <td align="center" width="400" valign="top">
-  <p><strong>Databases</strong></p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
-  <a href="https://mariadb.org/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" height="50" style="vertical-align: middle; margin-left: -10px;" />
-  </a>
-</td>
-      <td align="center" width="400" valign="top">
-        <p><strong>Tools & OS</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=arch,vim,neovim&theme=dark" /></kbd>
-      </td>
-    </tr>
-  </table>
-</div>
----
+### Tech stack
 
-## <picture><img src="https://github.com/Di3go0-0/Di3go0-0/blob/main/gif/Statistics.gif?raw=true" width="50px"></picture> **GitHub Stats**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,graphql,rust&theme=dark" alt="Languages and frameworks"/><br>
+  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,docker,githubactions,linux&theme=dark" alt="Cloud and DevOps"/><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,dynamodb&theme=dark" alt="Databases"/>
+</p>
 
-<details>
-  <summary><h3 align="center">💻 GitHub Profile Stats</h3></summary>
-  <div align="center">
+### Featured projects
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Di3go0-0&theme=discord_old_blurple)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Di3go0-0&theme=discord_old_blurple)&nbsp;&nbsp;
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Di3go0-0&theme=discord_old_blurple)
+| Project | What it is | Stack |
+|---|---|---|
+| [**orderly**](https://github.com/Di3go0-0/orderly) | 100% serverless order platform: hexagonal + DDD, transactional Outbox, SAGA with compensation, OpenSearch read model | Lambda · DynamoDB · EventBridge · SQS · SNS · Terraform |
+| [**tenant-platform-api**](https://github.com/Di3go0-0/tenant-platform-api) | Multi-tenant SaaS API: tenant isolation, RBAC, subscription plans, Redis rate limiting, audit logging | NestJS · PostgreSQL · Redis · Docker · GitHub Actions |
+| [**auth-microservice**](https://github.com/Di3go0-0/auth-microservice) | Auth microservices with vertical sharding across 3 databases and SAGA for distributed transactions | NestJS · PostgreSQL · TypeORM · Docker |
+| [**products-iaas**](https://github.com/Di3go0-0/products-iaas) | Product management API with vertical data fragmentation | NestJS · TypeScript |
+| [**chat-hub**](https://github.com/Di3go0-0/chat-hub) | Real-time chat application | NestJS · WebSockets · React |
+| [**telemetrix**](https://github.com/Di3go0-0/telemetrix) | IoT infrastructure monitoring platform with AI for telecom | TypeScript |
+| [**dbtui**](https://github.com/Di3go0-0/dbtui) | Terminal database client | Rust |
 
-  </div>
-</details>
+### Experience
 
-<details>
-  <summary><h3 align="center">🔝 Top Contributed Repo</h3></summary>
-   <div align="center">
-     
-   ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Di3go0-0&theme=discord_old_blurple)
-   ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Di3go0-0&theme=discord_old_blurple&utcOffset=8)  
-   </div>
-</details>
+- **Backend Developer · LinkTic** (Dec 2025 – present): microservices for a financial platform with NestJS, gRPC, Azure Service Bus, SAGA and Outbox.
+- **Backend Developer · Universidad Tecnológica de Pereira** (Jan 2024 – Dec 2025): NestJS microservices for institutional systems, JWT + RBAC, Oracle and PostgreSQL.
+- **Full Stack Developer, backend focus · Freelance** (Jan 2022 – Dec 2023): e-commerce APIs, serverless order processing with Lambda and SQS.
 
-<div align="center">
-  <img alt="Coding" align="center" src="https://github.com/Di3go0-0/Di3go0-0/blob/main/gif/de3zz9z-ffa11131-1b4b-4e9f-8d01-aaddb1a14243.gif">
-</div>
+### GitHub stats
 
-<div align="center">
-  <h2> ❛❟❛ My Contributions ❟❛❟ </h2>
-  <br>
-  <img src="https://github.com/Di3go0-0/Di3go0-0/blob/output/github-contribution-grid-snake.svg" alt="snake contributions" />
-  <br><br><br>
-</div>
-
-## 📫 Contact
-
-- Email: juandiegorinconfranco@gmail.com
-- LinkedIn: [Diego Rincón](https://www.linkedin.com/in/diego-rincón-0aab7227b/)
-- Instagram: [Di3ghoul](https://www.instagram.com/di3ghoul/)
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Di3go0-0&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Di3go0-0&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages"/>
+</p>
