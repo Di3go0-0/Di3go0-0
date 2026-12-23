@@ -11,7 +11,7 @@ src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visit
 <h1 align="center"><b>Hi, I'm Diego</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Backend+Developer,;Systems+and+Computing+Engineer,;Active+Learner/Researcher,;Love+to+learn+new+things..<3;:)+Arch+Linux%2C+Hyprland+%26+Nvim+Enthusiast!+%3C3">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Backend+Developer;NestJS+%C2%B7+TypeScript+%C2%B7+Node.js;Hexagonal+Architecture+%26+DDD;Event-Driven+Systems+on+AWS;Arch+Linux%2C+Hyprland+%26+Nvim+Enthusiast+%3C3">
 </p>
 
 ## <picture><img src="https://github.com/Di3go0-0/Di3go0-0/blob/main/gif/about_me.gif" width="50px"></picture> **About Me**
@@ -19,14 +19,14 @@ src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visit
   <div align="center" style="display: flex;">
   <h1>👋 Hi, I'm Diego Rincón</h1>
   <p>
-    <b>Systems and Computing Engineer | Backend Developer</b>
+    <b>Backend Developer | Systems and Computing Engineer</b>
   </p>
   <p>
-    I build scalable, high-performance server-side applications with <b>Node.js, NestJS, and TypeScript</b>. 
-    My focus is on <b>Clean Architecture, Microservices</b>, and ensuring data consistency through advanced patterns like <b>SAGA</b>.
+    I design and build backend services with <b>Node.js, NestJS and TypeScript</b>, applying <b>Hexagonal Architecture (ports and adapters)</b> and <b>DDD</b>.
+    I work on <b>event-driven microservices</b> on AWS and Azure, keeping data consistent across services with patterns like <b>SAGA</b> and <b>Outbox</b>.
   </p>
   <p>
-    🚀 Currently diving deep into Distributed Systems and Cloud Infrastructure. 
+    🚀 Currently building cloud-native systems with AWS (Lambda, SQS, EventBridge, DynamoDB) and Terraform. 
     <br>
     🏋️ Outside of code, you'll find me hitting personal bests at the gym or exploring new music.
   </p>
@@ -63,11 +63,11 @@ src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visit
     <tr>
       <td align="center" width="400" valign="top">
         <p><strong>Languages</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=js,ts,cs&theme=dark" /></kbd>
+        <kbd><img src="https://skillicons.dev/icons?i=ts,js,nodejs&theme=dark" /></kbd>
       </td>
       <td align="center" width="400" valign="top">
         <p><strong>Frameworks & Libraries</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=nest,express,react,dotnet&theme=dark" /></kbd>
+        <kbd><img src="https://skillicons.dev/icons?i=nestjs,express,graphql,jest&theme=dark" /></kbd>
       </td>
     </tr>
     <tr>
@@ -76,13 +76,23 @@ src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visit
         <div align="center">
           <kbd>
             <img src="https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white" height="35" style="vertical-align: middle; margin-right: 5px; border-radius: 4px;" />
-            <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" style="vertical-align: middle;" />
+            <img src="https://skillicons.dev/icons?i=postgres,mysql,dynamodb,redis,mongodb&theme=dark" height="40" style="vertical-align: middle;" />
           </kbd>
         </div>
       </td>
       <td align="center" width="400" valign="top">
+        <p><strong>Cloud</strong></p>
+        <kbd><img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" /></kbd>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="400" valign="top">
+        <p><strong>DevOps & CI/CD</strong></p>
+        <kbd><img src="https://skillicons.dev/icons?i=docker,terraform,githubactions&theme=dark" /></kbd>
+      </td>
+      <td align="center" width="400" valign="top">
         <p><strong>Tools & Workflow</strong></p>
-        <kbd><img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,bash,docker&theme=dark" /></kbd>
+        <kbd><img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,bash,linux&theme=dark" /></kbd>
       </td>
     </tr>
   </table>
@@ -92,7 +102,7 @@ src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visit
 
 <div align="center">
   <h3>🎯 Hobbies & Interests</h3>
-  <p><em>Passionate about low-level programming and environment rice</em></p>
+  <p><em>Passionate about low-level programming, terminal tooling and Linux ricing</em></p>
   <br>
   <table align="center">
     <tr>
