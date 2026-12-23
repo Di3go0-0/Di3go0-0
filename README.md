@@ -41,15 +41,6 @@ src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visit
     <a href="https://www.linkedin.com/in/diego-rincón-0aab7227b/" target="_blank">
         <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" />
     </a>
-    <a href="https://discord.gg/.diego_03962" target="_blank">
-        <img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" />
-    </a>
-    <a href="https://stackoverflow.com/users/24175645/juan-diego-rincón" target="_blank">
-        <img src="https://skillicons.dev/icons?i=stackoverflow&theme=dark" alt="Stack Overflow" />
-    </a>
-    <a href="https://www.instagram.com/di3ghoul/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" />
-    </a>
 </div>
 
 ---
@@ -173,4 +164,3 @@ src="https://visitor-badge.laobi.icu/badge?page_id=Di3go0-0.Di3go0-0" alt="visit
 
 - Email: juandiegorinconfranco@gmail.com
 - LinkedIn: [Diego Rincón](https://www.linkedin.com/in/diego-rincón-0aab7227b/)
-- Instagram: [Di3ghoul](https://www.instagram.com/di3ghoul/)
